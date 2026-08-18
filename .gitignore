@@ -1,0 +1,14 @@
+# Build output
+*.exe
+*.o
+*.obj
+
+# Runtime data files (generated on first run)
+accounts.txt
+transactions.txt
+audit_log.txt
+atm_cash.txt
+receipt_*.txt
+
+# Editor
+.vscode/
